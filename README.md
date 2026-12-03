@@ -21,7 +21,7 @@ Reunir redes sociais em uma única página e explorar manipulação do DOM, pers
 
 ## Demonstração
 
-[Acessar o projeto](https://rahuan-rebello.github.io/linkhub/)
+[Acessar o projeto](https://rahuan-rebello.github.io/Linkhub/)
 
 A demonstração online poderá ser acessada pelo GitHub Pages após a publicação.
 
@@ -58,13 +58,6 @@ python -m http.server 8000
 
 Acesse [http://localhost:8000](http://localhost:8000).
 
-## Publicação no GitHub Pages
-
-Envie os arquivos para a raiz de um repositório e configure **Settings → Pages → Deploy from a branch → main → / (root)**. Mantenha o arquivo `.nojekyll` na raiz.
-
-## Observações e limitações
-
-Personalize o array `links` em `js/app.js` e as informações de perfil em `index.html`. O QR Code usa o serviço externo QRServer; o endereço da página é enviado ao serviço quando solicitado. O contador não representa acessos globais: os dados são armazenados no navegador.
 
 ## Autor
 
