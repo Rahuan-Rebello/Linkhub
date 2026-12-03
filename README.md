@@ -21,9 +21,7 @@ Reunir redes sociais em uma única página e explorar manipulação do DOM, pers
 
 ## Demonstração
 
-<!-- Após publicar, substitua SEU_USUARIO pelo seu usuário e remova os marcadores deste comentário.
-[Acessar o projeto](https://SEU_USUARIO.github.io/linkhub/)
--->
+[Acessar o projeto](https://rahuan-rebello.github.io/linkhub/)
 
 A demonstração online poderá ser acessada pelo GitHub Pages após a publicação.
 
